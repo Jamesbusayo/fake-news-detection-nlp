@@ -1,0 +1,23 @@
+# Data (download with kagglehub instead)
+*.csv
+data/
+
+# Trained models
+*.pkl
+*.h5
+*.keras
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Environment and secrets
+.env
+.venv/
+venv/
+kaggle.json
+
+# OS files
+.DS_Store
+Thumbs.db
